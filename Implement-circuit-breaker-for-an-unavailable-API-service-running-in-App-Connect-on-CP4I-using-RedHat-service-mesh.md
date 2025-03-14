@@ -12,7 +12,7 @@ Kiali Operator:  Kiali works with OpenShift Service Mesh to visualize the servic
 
 Solution: Circuit breaker is implemented using following architecture. The Red Hat service mesh allows you to create an isolated network of microservices. The traffic to these microservices can be controlled, monitored, load balanced, rate-limited, security using the configuration applied in the service mesh.
 
-Architecture:
+## Architecture:
 
 
 
