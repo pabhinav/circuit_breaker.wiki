@@ -1,4 +1,4 @@
-![Istio Architecture](Architecture)Welcome to the circuit_breaker wiki!
+                                                             Welcome to the circuit_breaker wiki!
 **Implement circuit breaker for an unavailable API service running in App Connect on CP4I using RedHat service mesh**
 Introduction:  Enterprise is hitting complete outage due to some applications not responding during heavy load. The outage are due to out of memory and high CPU utilization when many request are piled up at the application entry point since the backend is not available. In this article we are trying to solve this problem using Red Hat Service mesh which provides the way to stop sending request to the Application or API if it is unhealthy. This article shows how to implement circuit breaker when an application is not responding using Red Hat Service Mesh and IBM Cloud Pak for Integration – App Connect API service.
 
